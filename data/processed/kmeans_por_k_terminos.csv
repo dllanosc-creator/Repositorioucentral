@@ -1,0 +1,1126 @@
+﻿k,cluster_kmeans,ranking,termino,peso_centroide
+3,0,1,social,0.031213
+3,0,2,colombiano,0.02855
+3,0,3,mujer,0.026419
+3,0,4,vida,0.024937
+3,0,5,siglo,0.023592
+3,0,6,él,0.023082
+3,0,7,comunicación,0.021986
+3,0,8,obra,0.021795
+3,0,9,xxi,0.021641
+3,0,10,siglo xxi,0.021603
+3,0,11,colombiano siglo,0.021148
+3,0,12,historia,0.020376
+3,0,13,experiencia,0.019347
+3,0,14,colombia,0.019309
+3,0,15,musical,0.019189
+3,1,1,modelo,0.030824
+3,1,2,dato,0.026089
+3,1,3,sistema,0.023654
+3,1,4,análisis,0.020684
+3,1,5,colombia,0.020614
+3,1,6,diseño,0.019177
+3,1,7,información,0.017691
+3,1,8,desarrollo,0.017688
+3,1,9,calidad,0.017358
+3,1,10,gestión,0.016702
+3,1,11,bogotá,0.016654
+3,1,12,ambiental,0.015927
+3,1,13,empresa,0.015809
+3,1,14,evaluación,0.01478
+3,1,15,agua,0.01472
+3,2,1,tributario,0.097029
+3,2,2,impuesto,0.08948
+3,2,3,fiscal,0.063264
+3,2,4,renta,0.050719
+3,2,5,colombia,0.044014
+3,2,6,impuesto renta,0.037732
+3,2,7,análisis,0.031439
+3,2,8,tributación,0.029877
+3,2,9,ley,0.029123
+3,2,10,contribuyente,0.028227
+3,2,11,recaudo,0.027858
+3,2,12,evasión,0.027453
+3,2,13,económico,0.027134
+3,2,14,régimen,0.027109
+3,2,15,colombiano,0.026015
+4,0,1,modelo,0.031311
+4,0,2,dato,0.026768
+4,0,3,sistema,0.02443
+4,0,4,análisis,0.020573
+4,0,5,colombia,0.019644
+4,0,6,diseño,0.019578
+4,0,7,información,0.017884
+4,0,8,calidad,0.01783
+4,0,9,desarrollo,0.017715
+4,0,10,gestión,0.016517
+4,0,11,ambiental,0.016457
+4,0,12,bogotá,0.015962
+4,0,13,empresa,0.015856
+4,0,14,evaluación,0.015378
+4,0,15,agua,0.015315
+4,1,1,tributario,0.096024
+4,1,2,impuesto,0.088553
+4,1,3,fiscal,0.063606
+4,1,4,renta,0.050194
+4,1,5,colombia,0.044074
+4,1,6,impuesto renta,0.037341
+4,1,7,análisis,0.031656
+4,1,8,tributación,0.029568
+4,1,9,ley,0.028821
+4,1,10,económico,0.027981
+4,1,11,contribuyente,0.027934
+4,1,12,recaudo,0.027569
+4,1,13,evasión,0.027168
+4,1,14,régimen,0.026828
+4,1,15,colombiano,0.025745
+4,2,1,colombiano siglo,0.267445
+4,2,2,siglo,0.259264
+4,2,3,xxi,0.253679
+4,2,4,siglo xxi,0.252886
+4,2,5,colombiano,0.143385
+4,2,6,literatura colombiano,0.128105
+4,2,7,xxi literatura,0.12356
+4,2,8,xxi colombiano,0.12356
+4,2,9,literatura,0.112283
+4,2,10,novela,0.106453
+4,2,11,novela colombiano,0.086362
+4,2,12,vida,0.04525
+4,2,13,cuento,0.04014
+4,2,14,historia,0.032509
+4,2,15,poesía,0.03099
+4,3,1,social,0.031817
+4,3,2,mujer,0.025063
+4,3,3,comunicación,0.024858
+4,3,4,él,0.02247
+4,3,5,vida,0.022276
+4,3,6,colombia,0.021557
+4,3,7,obra,0.021359
+4,3,8,musical,0.020332
+4,3,9,experiencia,0.020271
+4,3,10,colombiano,0.018575
+4,3,11,bogotá,0.018569
+4,3,12,historia,0.01846
+4,3,13,relación,0.018371
+4,3,14,música,0.017534
+4,3,15,joven,0.017448
+5,0,1,ambiental,0.028559
+5,0,2,agua,0.027859
+5,0,3,sistema,0.024813
+5,0,4,diseño,0.02382
+5,0,5,calidad,0.023055
+5,0,6,especie,0.022958
+5,0,7,zona,0.018771
+5,0,8,colombia,0.018422
+5,0,9,desarrollo,0.018369
+5,0,10,suelo,0.01753
+5,0,11,alto,0.016712
+5,0,12,evaluación,0.016619
+5,0,13,bogotá,0.016585
+5,0,14,aire,0.016431
+5,0,15,municipio,0.016093
+5,1,1,tributario,0.098056
+5,1,2,impuesto,0.090427
+5,1,3,fiscal,0.063134
+5,1,4,renta,0.051256
+5,1,5,colombia,0.044147
+5,1,6,impuesto renta,0.038131
+5,1,7,análisis,0.031433
+5,1,8,tributación,0.030193
+5,1,9,ley,0.029431
+5,1,10,contribuyente,0.028525
+5,1,11,recaudo,0.028153
+5,1,12,evasión,0.027743
+5,1,13,régimen,0.027396
+5,1,14,económico,0.027126
+5,1,15,colombiano,0.025758
+5,2,1,social,0.032349
+5,2,2,mujer,0.025488
+5,2,3,comunicación,0.024022
+5,2,4,vida,0.022494
+5,2,5,él,0.022183
+5,2,6,colombia,0.02196
+5,2,7,obra,0.021309
+5,2,8,experiencia,0.020398
+5,2,9,musical,0.020284
+5,2,10,bogotá,0.020048
+5,2,11,relación,0.018659
+5,2,12,historia,0.018242
+5,2,13,colombiano,0.017582
+5,2,14,música,0.017493
+5,2,15,joven,0.017407
+5,3,1,modelo,0.053286
+5,3,2,dato,0.039135
+5,3,3,empresa,0.033203
+5,3,4,gestión,0.028296
+5,3,5,análisis,0.028027
+5,3,6,información,0.025063
+5,3,7,red,0.023941
+5,3,8,sistema,0.023879
+5,3,9,clasificación,0.022193
+5,3,10,red neuronal,0.021288
+5,3,11,neuronal,0.021284
+5,3,12,aprendizaje,0.021277
+5,3,13,learning,0.021257
+5,3,14,financiero,0.021093
+5,3,15,machine,0.021065
+5,4,1,colombiano siglo,0.267445
+5,4,2,siglo,0.259264
+5,4,3,xxi,0.253679
+5,4,4,siglo xxi,0.252886
+5,4,5,colombiano,0.143385
+5,4,6,literatura colombiano,0.128105
+5,4,7,xxi literatura,0.12356
+5,4,8,xxi colombiano,0.12356
+5,4,9,literatura,0.112283
+5,4,10,novela,0.106453
+5,4,11,novela colombiano,0.086362
+5,4,12,vida,0.04525
+5,4,13,cuento,0.04014
+5,4,14,historia,0.032509
+5,4,15,poesía,0.03099
+6,0,1,social,0.039978
+6,0,2,mujer,0.031585
+6,0,3,comunicación,0.030992
+6,0,4,vida,0.026441
+6,0,5,él,0.022594
+6,0,6,colombia,0.022081
+6,0,7,violencia,0.020264
+6,0,8,experiencia,0.020203
+6,0,9,relación,0.020124
+6,0,10,joven,0.019982
+6,0,11,historia,0.019952
+6,0,12,bogotá,0.019737
+6,0,13,identidad,0.019022
+6,0,14,espacio,0.017817
+6,0,15,digital,0.016096
+6,1,1,tributario,0.09754
+6,1,2,impuesto,0.089951
+6,1,3,fiscal,0.062801
+6,1,4,renta,0.050986
+6,1,5,colombia,0.043914
+6,1,6,impuesto renta,0.03793
+6,1,7,análisis,0.031268
+6,1,8,tributación,0.030034
+6,1,9,ley,0.029276
+6,1,10,contribuyente,0.028375
+6,1,11,recaudo,0.028005
+6,1,12,evasión,0.027597
+6,1,13,régimen,0.027252
+6,1,14,económico,0.026983
+6,1,15,colombiano,0.026152
+6,2,1,colombiano siglo,0.267445
+6,2,2,siglo,0.259264
+6,2,3,xxi,0.253679
+6,2,4,siglo xxi,0.252886
+6,2,5,colombiano,0.143385
+6,2,6,literatura colombiano,0.128105
+6,2,7,xxi literatura,0.12356
+6,2,8,xxi colombiano,0.12356
+6,2,9,literatura,0.112283
+6,2,10,novela,0.106453
+6,2,11,novela colombiano,0.086362
+6,2,12,vida,0.04525
+6,2,13,cuento,0.04014
+6,2,14,historia,0.032509
+6,2,15,poesía,0.03099
+6,3,1,modelo,0.077758
+6,3,2,dato,0.060565
+6,3,3,red,0.041888
+6,3,4,red neuronal,0.041203
+6,3,5,neuronal,0.04119
+6,3,6,learning,0.041011
+6,3,7,clasificación,0.040695
+6,3,8,machine,0.040648
+6,3,9,machine learning,0.039194
+6,3,10,aprendizaje,0.038962
+6,3,11,análisis,0.031235
+6,3,12,técnica,0.030346
+6,3,13,procesamiento,0.029722
+6,3,14,predictivo,0.029194
+6,3,15,procesamiento lenguaje,0.02601
+6,4,1,sistema,0.026854
+6,4,2,diseño,0.023364
+6,4,3,colombia,0.021767
+6,4,4,ambiental,0.020916
+6,4,5,agua,0.02012
+6,4,6,calidad,0.019691
+6,4,7,desarrollo,0.018683
+6,4,8,gestión,0.017772
+6,4,9,análisis,0.017034
+6,4,10,información,0.016975
+6,4,11,especie,0.016907
+6,4,12,empresa,0.016491
+6,4,13,evaluación,0.016455
+6,4,14,control,0.01633
+6,4,15,bogotá,0.016259
+6,5,1,musical,0.075958
+6,5,2,música,0.053848
+6,5,3,teatro,0.045753
+6,5,4,interpretación,0.045702
+6,5,5,teatral,0.044538
+6,5,6,obra,0.041227
+6,5,7,formación,0.036478
+6,5,8,creación,0.034976
+6,5,9,personaje,0.034256
+6,5,10,actor,0.030711
+6,5,11,colombiano,0.028578
+6,5,12,repertorio,0.02838
+6,5,13,arte,0.027669
+6,5,14,artístico,0.027653
+6,5,15,escénico,0.027334
+7,0,1,obra,0.041071
+7,0,2,musical,0.035802
+7,0,3,él,0.030942
+7,0,4,personaje,0.030749
+7,0,5,música,0.029551
+7,0,6,vida,0.028637
+7,0,7,historia,0.025377
+7,0,8,creación,0.022
+7,0,9,interpretación,0.02154
+7,0,10,cuerpo,0.021132
+7,0,11,teatral,0.020398
+7,0,12,teatro,0.020196
+7,0,13,cuento,0.02006
+7,0,14,vivir,0.019762
+7,0,15,voz,0.019142
+7,1,1,tributario,0.099517
+7,1,2,impuesto,0.092041
+7,1,3,fiscal,0.064102
+7,1,4,renta,0.052649
+7,1,5,colombia,0.043794
+7,1,6,impuesto renta,0.039167
+7,1,7,tributación,0.031014
+7,1,8,análisis,0.030976
+7,1,9,contribuyente,0.029301
+7,1,10,ley,0.029089
+7,1,11,recaudo,0.028918
+7,1,12,evasión,0.028497
+7,1,13,económico,0.027514
+7,1,14,régimen,0.027388
+7,1,15,colombiano,0.026099
+7,2,1,especie,0.040927
+7,2,2,agua,0.0406
+7,2,3,suelo,0.029358
+7,2,4,ambiental,0.029057
+7,2,5,cundinamarca,0.027304
+7,2,6,municipio,0.022805
+7,2,7,efecto,0.022575
+7,2,8,colombia,0.022451
+7,2,9,zona,0.021555
+7,2,10,diversidad,0.02099
+7,2,11,crecimiento,0.020344
+7,2,12,cultivo,0.020204
+7,2,13,alto,0.020025
+7,2,14,calidad,0.019585
+7,2,15,tratamiento,0.019557
+7,3,1,colombiano siglo,0.267445
+7,3,2,siglo,0.259264
+7,3,3,xxi,0.253679
+7,3,4,siglo xxi,0.252886
+7,3,5,colombiano,0.143385
+7,3,6,literatura colombiano,0.128105
+7,3,7,xxi literatura,0.12356
+7,3,8,xxi colombiano,0.12356
+7,3,9,literatura,0.112283
+7,3,10,novela,0.106453
+7,3,11,novela colombiano,0.086362
+7,3,12,vida,0.04525
+7,3,13,cuento,0.04014
+7,3,14,historia,0.032509
+7,3,15,poesía,0.03099
+7,4,1,social,0.0617
+7,4,2,comunicación,0.045287
+7,4,3,mujer,0.034394
+7,4,4,colombia,0.030136
+7,4,5,bogotá,0.024506
+7,4,6,representación,0.023072
+7,4,7,medio,0.02293
+7,4,8,violencia,0.022537
+7,4,9,experiencia,0.022307
+7,4,10,comunicativo,0.021755
+7,4,11,colombiano,0.02156
+7,4,12,red,0.021149
+7,4,13,género,0.021131
+7,4,14,análisis,0.021045
+7,4,15,aspecto,0.020893
+7,5,1,modelo,0.074814
+7,5,2,dato,0.061711
+7,5,3,red,0.045332
+7,5,4,red neuronal,0.044714
+7,5,5,neuronal,0.044697
+7,5,6,learning,0.043963
+7,5,7,clasificación,0.043625
+7,5,8,machine,0.043574
+7,5,9,machine learning,0.042016
+7,5,10,aprendizaje,0.038869
+7,5,11,procesamiento,0.035095
+7,5,12,análisis,0.032618
+7,5,13,predictivo,0.031296
+7,5,14,técnica,0.031213
+7,5,15,procesamiento lenguaje,0.027883
+7,6,1,sistema,0.034339
+7,6,2,diseño,0.033152
+7,6,3,empresa,0.027414
+7,6,4,gestión,0.026896
+7,6,5,modelo,0.023131
+7,6,6,colombia,0.022912
+7,6,7,desarrollo,0.022718
+7,6,8,información,0.021163
+7,6,9,bogotá,0.020798
+7,6,10,implementación,0.01937
+7,6,11,calidad,0.018418
+7,6,12,control,0.018232
+7,6,13,dato,0.017709
+7,6,14,análisis,0.017407
+7,6,15,aire,0.016895
+8,0,1,agua,0.038147
+8,0,2,especie,0.037283
+8,0,3,ambiental,0.03587
+8,0,4,suelo,0.02594
+8,0,5,calidad,0.024639
+8,0,6,municipio,0.023886
+8,0,7,zona,0.023769
+8,0,8,cundinamarca,0.023104
+8,0,9,colombia,0.021606
+8,0,10,efecto,0.020553
+8,0,11,alto,0.020424
+8,0,12,evaluación,0.020024
+8,0,13,actividad,0.019655
+8,0,14,impacto,0.0194
+8,0,15,tratamiento,0.019337
+8,1,1,tributario,0.096024
+8,1,2,impuesto,0.088553
+8,1,3,fiscal,0.062608
+8,1,4,renta,0.050194
+8,1,5,colombia,0.044432
+8,1,6,impuesto renta,0.037341
+8,1,7,análisis,0.031668
+8,1,8,tributación,0.029568
+8,1,9,ley,0.028821
+8,1,10,contribuyente,0.027934
+8,1,11,recaudo,0.027569
+8,1,12,económico,0.027355
+8,1,13,evasión,0.027168
+8,1,14,régimen,0.026828
+8,1,15,colombiano,0.026002
+8,2,1,colombiano siglo,0.267445
+8,2,2,siglo,0.259264
+8,2,3,xxi,0.253679
+8,2,4,siglo xxi,0.252886
+8,2,5,colombiano,0.143385
+8,2,6,literatura colombiano,0.128105
+8,2,7,xxi literatura,0.12356
+8,2,8,xxi colombiano,0.12356
+8,2,9,literatura,0.112283
+8,2,10,novela,0.106453
+8,2,11,novela colombiano,0.086362
+8,2,12,vida,0.04525
+8,2,13,cuento,0.04014
+8,2,14,historia,0.032509
+8,2,15,poesía,0.03099
+8,3,1,musical,0.049033
+8,3,2,música,0.037887
+8,3,3,colombia,0.03335
+8,3,4,teatro,0.027829
+8,3,5,bogotá,0.027098
+8,3,6,interpretación,0.026677
+8,3,7,análisis,0.026026
+8,3,8,colombiano,0.025819
+8,3,9,formación,0.023861
+8,3,10,social,0.021483
+8,3,11,obra,0.020759
+8,3,12,contexto,0.020428
+8,3,13,teatral,0.019642
+8,3,14,profesional,0.019548
+8,3,15,escénico,0.019437
+8,4,1,comunicación,0.066206
+8,4,2,social,0.060924
+8,4,3,mujer,0.038394
+8,4,4,identidad,0.031687
+8,4,5,digital,0.030873
+8,4,6,medio,0.030695
+8,4,7,comunicativo,0.030054
+8,4,8,experiencia,0.027448
+8,4,9,bogotá,0.027176
+8,4,10,representación,0.026666
+8,4,11,joven,0.026018
+8,4,12,construcción,0.024862
+8,4,13,espacio,0.024741
+8,4,14,colombia,0.02462
+8,4,15,red,0.023575
+8,5,1,sistema,0.038205
+8,5,2,diseño,0.037249
+8,5,3,empresa,0.03178
+8,5,4,gestión,0.029274
+8,5,5,información,0.025972
+8,5,6,desarrollo,0.025409
+8,5,7,modelo,0.023137
+8,5,8,control,0.022977
+8,5,9,colombia,0.020957
+8,5,10,implementación,0.020751
+8,5,11,dato,0.020193
+8,5,12,organización,0.017785
+8,5,13,costo,0.017732
+8,5,14,análisis,0.017467
+8,5,15,sector,0.016356
+8,6,1,modelo,0.079334
+8,6,2,dato,0.060133
+8,6,3,red,0.046883
+8,6,4,red neuronal,0.045172
+8,6,5,neuronal,0.045158
+8,6,6,learning,0.045045
+8,6,7,machine,0.044054
+8,6,8,clasificación,0.043179
+8,6,9,machine learning,0.043049
+8,6,10,aprendizaje,0.03969
+8,6,11,análisis,0.034126
+8,6,12,técnica,0.032936
+8,6,13,predictivo,0.030996
+8,6,14,procesamiento,0.029285
+8,6,15,aprendizaje automático,0.027922
+8,7,1,personaje,0.042368
+8,7,2,vida,0.041633
+8,7,3,obra,0.040695
+8,7,4,él,0.03927
+8,7,5,cuento,0.035602
+8,7,6,historia,0.03283
+8,7,7,novela,0.030723
+8,7,8,mujer,0.028762
+8,7,9,cuerpo,0.026593
+8,7,10,vivir,0.02659
+8,7,11,violencia,0.024174
+8,7,12,padre,0.023905
+8,7,13,madre,0.023556
+8,7,14,casa,0.023245
+8,7,15,mundo,0.022448
+9,0,1,modelo,0.079166
+9,0,2,dato,0.055634
+9,0,3,red neuronal,0.055188
+9,0,4,neuronal,0.055176
+9,0,5,learning,0.054868
+9,0,6,red,0.054123
+9,0,7,machine,0.053634
+9,0,8,clasificación,0.052922
+9,0,9,machine learning,0.052371
+9,0,10,aprendizaje,0.047763
+9,0,11,procesamiento,0.036675
+9,0,12,predictivo,0.03336
+9,0,13,aprendizaje automático,0.033242
+9,0,14,procesamiento lenguaje,0.032826
+9,0,15,análisis,0.031508
+9,1,1,musical,0.115969
+9,1,2,música,0.087631
+9,1,3,interpretación,0.046678
+9,1,4,repertorio,0.038247
+9,1,5,obra,0.037996
+9,1,6,violín,0.032115
+9,1,7,músico,0.032081
+9,1,8,interpretativo,0.030141
+9,1,9,artístico,0.028912
+9,1,10,compositor,0.027929
+9,1,11,técnico,0.026963
+9,1,12,banda,0.026461
+9,1,13,formación,0.025802
+9,1,14,análisis musical,0.025719
+9,1,15,análisis,0.025266
+9,2,1,sistema,0.039015
+9,2,2,diseño,0.034072
+9,2,3,empresa,0.029496
+9,2,4,modelo,0.029157
+9,2,5,gestión,0.026607
+9,2,6,dato,0.025277
+9,2,7,información,0.024678
+9,2,8,desarrollo,0.021776
+9,2,9,control,0.021696
+9,2,10,implementación,0.021614
+9,2,11,colombia,0.020017
+9,2,12,análisis,0.019767
+9,2,13,servicio,0.017247
+9,2,14,herramienta,0.016837
+9,2,15,financiero,0.016532
+9,3,1,tributario,0.100116
+9,3,2,impuesto,0.092137
+9,3,3,fiscal,0.064808
+9,3,4,renta,0.052936
+9,3,5,colombia,0.043964
+9,3,6,impuesto renta,0.039381
+9,3,7,análisis,0.030968
+9,3,8,tributación,0.030832
+9,3,9,contribuyente,0.029461
+9,3,10,ley,0.028908
+9,3,11,recaudo,0.028447
+9,3,12,evasión,0.028225
+9,3,13,régimen,0.027538
+9,3,14,económico,0.027409
+9,3,15,colombiano,0.02564
+9,4,1,vida,0.046831
+9,4,2,cuento,0.03998
+9,4,3,él,0.038631
+9,4,4,obra,0.03832
+9,4,5,historia,0.037397
+9,4,6,novela,0.034501
+9,4,7,mujer,0.031646
+9,4,8,vivir,0.029159
+9,4,9,personaje,0.028333
+9,4,10,violencia,0.027438
+9,4,11,madre,0.026452
+9,4,12,casa,0.026103
+9,4,13,padre,0.025977
+9,4,14,ficción,0.023918
+9,4,15,mundo,0.023342
+9,5,1,social,0.06131
+9,5,2,comunicación,0.049296
+9,5,3,mujer,0.032635
+9,5,4,colombia,0.029407
+9,5,5,bogotá,0.025178
+9,5,6,medio,0.02372
+9,5,7,digital,0.023464
+9,5,8,representación,0.02296
+9,5,9,análisis,0.02275
+9,5,10,experiencia,0.022408
+9,5,11,identidad,0.021605
+9,5,12,red,0.021575
+9,5,13,aspecto,0.021371
+9,5,14,colombiano,0.021174
+9,5,15,red social,0.021115
+9,6,1,ambiental,0.038054
+9,6,2,agua,0.034589
+9,6,3,especie,0.033504
+9,6,4,cundinamarca,0.028877
+9,6,5,calidad,0.027351
+9,6,6,colombia,0.026107
+9,6,7,suelo,0.025963
+9,6,8,municipio,0.023936
+9,6,9,zona,0.023426
+9,6,10,impacto,0.022683
+9,6,11,bogotá,0.02223
+9,6,12,alto,0.02128
+9,6,13,actividad,0.020245
+9,6,14,evaluación,0.019765
+9,6,15,sostenible,0.019231
+9,7,1,teatral,0.092867
+9,7,2,teatro,0.092721
+9,7,3,actor,0.061947
+9,7,4,personaje,0.060314
+9,7,5,entrenamiento,0.052745
+9,7,6,escénico,0.050728
+9,7,7,arte,0.041009
+9,7,8,formación,0.039358
+9,7,9,actuación,0.039129
+9,7,10,creación personaje,0.03817
+9,7,11,producción dirección,0.03653
+9,7,12,actoral,0.0365
+9,7,13,ópera,0.036229
+9,7,14,dirección colombiano,0.035519
+9,7,15,taller,0.034848
+9,8,1,colombiano siglo,0.267445
+9,8,2,siglo,0.259264
+9,8,3,xxi,0.253679
+9,8,4,siglo xxi,0.252886
+9,8,5,colombiano,0.143385
+9,8,6,literatura colombiano,0.128105
+9,8,7,xxi literatura,0.12356
+9,8,8,xxi colombiano,0.12356
+9,8,9,literatura,0.112283
+9,8,10,novela,0.106453
+9,8,11,novela colombiano,0.086362
+9,8,12,vida,0.04525
+9,8,13,cuento,0.04014
+9,8,14,historia,0.032509
+9,8,15,poesía,0.03099
+10,0,1,sistema,0.045434
+10,0,2,diseño,0.043851
+10,0,3,empresa,0.03812
+10,0,4,gestión,0.034561
+10,0,5,modelo,0.031507
+10,0,6,control,0.027545
+10,0,7,implementación,0.025001
+10,0,8,desarrollo,0.024822
+10,0,9,información,0.022859
+10,0,10,organización,0.021334
+10,0,11,riesgo,0.021097
+10,0,12,seguridad,0.020186
+10,0,13,dispositivo,0.018864
+10,0,14,prueba,0.018516
+10,0,15,dato,0.01836
+10,1,1,personaje,0.040618
+10,1,2,obra,0.036732
+10,1,3,vida,0.036267
+10,1,4,él,0.035864
+10,1,5,historia,0.028365
+10,1,6,cuento,0.027732
+10,1,7,novela,0.027101
+10,1,8,vivir,0.02578
+10,1,9,cuerpo,0.02536
+10,1,10,voz,0.024919
+10,1,11,mundo,0.022383
+10,1,12,teatral,0.022248
+10,1,13,padre,0.021405
+10,1,14,libro,0.021058
+10,1,15,cine,0.021051
+10,2,1,agua,0.039628
+10,2,2,ambiental,0.036853
+10,2,3,especie,0.034295
+10,2,4,suelo,0.028632
+10,2,5,cundinamarca,0.028294
+10,2,6,municipio,0.024777
+10,2,7,impacto,0.022771
+10,2,8,colombia,0.022357
+10,2,9,evaluación,0.021499
+10,2,10,zona,0.021408
+10,2,11,efecto,0.020692
+10,2,12,sostenible,0.020228
+10,2,13,actividad,0.019709
+10,2,14,calidad,0.01963
+10,2,15,diversidad,0.019474
+10,3,1,modelo,0.064118
+10,3,2,dato,0.057023
+10,3,3,red,0.03905
+10,3,4,clasificación,0.038169
+10,3,5,learning,0.0379
+10,3,6,machine,0.037564
+10,3,7,red neuronal,0.036534
+10,3,8,neuronal,0.03653
+10,3,9,machine learning,0.036221
+10,3,10,aprendizaje,0.033881
+10,3,11,análisis,0.030454
+10,3,12,procesamiento,0.029348
+10,3,13,técnica,0.027653
+10,3,14,predictivo,0.0259
+10,3,15,procesamiento lenguaje,0.024037
+10,4,1,tributario,0.102394
+10,4,2,impuesto,0.094691
+10,4,3,fiscal,0.0647
+10,4,4,renta,0.055356
+10,4,5,colombia,0.043302
+10,4,6,impuesto renta,0.041181
+10,4,7,tributación,0.032241
+10,4,8,análisis,0.03082
+10,4,9,contribuyente,0.030807
+10,4,10,evasión,0.029475
+10,4,11,recaudo,0.028839
+10,4,12,régimen,0.028797
+10,4,13,ley,0.028389
+10,4,14,económico,0.028128
+10,4,15,colombiano,0.025848
+10,5,1,comunicación,0.058773
+10,5,2,social,0.047725
+10,5,3,derecho,0.0349
+10,5,4,joven,0.028036
+10,5,5,colombia,0.027306
+10,5,6,educación,0.027273
+10,5,7,relación,0.026232
+10,5,8,digital,0.024987
+10,5,9,experiencia,0.024627
+10,5,10,público,0.023585
+10,5,11,medio,0.023369
+10,5,12,contexto,0.023268
+10,5,13,profesional,0.022779
+10,5,14,espacio,0.021996
+10,5,15,estrategia,0.021921
+10,6,1,bogotá,0.079949
+10,6,2,bogotá colombia,0.057044
+10,6,3,colombia,0.046602
+10,6,4,ciudad,0.043165
+10,6,5,ciudad bogotá,0.036283
+10,6,6,aire,0.034423
+10,6,7,calidad aire,0.030232
+10,6,8,comunidad,0.024391
+10,6,9,calidad,0.024088
+10,6,10,análisis,0.021326
+10,6,11,público,0.021284
+10,6,12,contaminación,0.01821
+10,6,13,información,0.018188
+10,6,14,percepción,0.017969
+10,6,15,concentración,0.017948
+10,7,1,mujer,0.10568
+10,7,2,social,0.076508
+10,7,3,representación,0.053767
+10,7,4,político,0.035154
+10,7,5,feminista,0.033124
+10,7,6,género,0.032015
+10,7,7,femenino,0.029452
+10,7,8,aspecto,0.029346
+10,7,9,aspecto social,0.027685
+10,7,10,comunicación,0.027659
+10,7,11,experiencia,0.026854
+10,7,12,colombia,0.026736
+10,7,13,violencia,0.026439
+10,7,14,conflicto,0.026038
+10,7,15,feminismo,0.025516
+10,8,1,colombiano siglo,0.267445
+10,8,2,siglo,0.259264
+10,8,3,xxi,0.253679
+10,8,4,siglo xxi,0.252886
+10,8,5,colombiano,0.143385
+10,8,6,literatura colombiano,0.128105
+10,8,7,xxi literatura,0.12356
+10,8,8,xxi colombiano,0.12356
+10,8,9,literatura,0.112283
+10,8,10,novela,0.106453
+10,8,11,novela colombiano,0.086362
+10,8,12,vida,0.04525
+10,8,13,cuento,0.04014
+10,8,14,historia,0.032509
+10,8,15,poesía,0.03099
+10,9,1,musical,0.132872
+10,9,2,música,0.099574
+10,9,3,interpretación,0.054685
+10,9,4,obra,0.04185
+10,9,5,repertorio,0.041726
+10,9,6,formación,0.034924
+10,9,7,músico,0.033575
+10,9,8,violín,0.033118
+10,9,9,ópera,0.033103
+10,9,10,técnico,0.032769
+10,9,11,cantante,0.031738
+10,9,12,interpretativo,0.031568
+10,9,13,análisis,0.031138
+10,9,14,compositor,0.030341
+10,9,15,lírico,0.030114
+11,0,1,seguridad,0.108588
+11,0,2,covid,0.091421
+11,0,3,pandemia,0.088285
+11,0,4,informático,0.086592
+11,0,5,seguridad informático,0.082693
+11,0,6,seguridad información,0.071501
+11,0,7,gestión seguridad,0.070735
+11,0,8,sistema gestión,0.06957
+11,0,9,pandemia covid,0.063474
+11,0,10,gestión,0.052749
+11,0,11,sistema,0.051954
+11,0,12,información,0.043632
+11,0,13,empresa,0.042677
+11,0,14,prueba penetración,0.040737
+11,0,15,penetración seguridad,0.040737
+11,1,1,especie,0.063603
+11,1,2,bogotá,0.028123
+11,1,3,diversidad,0.02727
+11,1,4,aire,0.027155
+11,1,5,conservación,0.025525
+11,1,6,bosque,0.023983
+11,1,7,calidad aire,0.023359
+11,1,8,zona,0.022197
+11,1,9,familia,0.021257
+11,1,10,ambiental,0.020157
+11,1,11,efecto,0.020008
+11,1,12,colombia,0.019914
+11,1,13,crecimiento,0.019644
+11,1,14,actividad,0.019613
+11,1,15,grupo,0.019013
+11,2,1,agua,0.070438
+11,2,2,ambiental,0.053978
+11,2,3,suelo,0.049295
+11,2,4,municipio,0.03811
+11,2,5,cultivo,0.034915
+11,2,6,calidad,0.033773
+11,2,7,hídrico,0.031162
+11,2,8,agrícola,0.03034
+11,2,9,impacto,0.030131
+11,2,10,cundinamarca,0.029304
+11,2,11,tratamiento,0.029181
+11,2,12,residual,0.028935
+11,2,13,evaluación,0.028129
+11,2,14,agua residual,0.027307
+11,2,15,zona,0.026832
+11,3,1,vida,0.043185
+11,3,2,obra,0.041023
+11,3,3,él,0.038914
+11,3,4,personaje,0.037447
+11,3,5,cuento,0.03613
+11,3,6,historia,0.034352
+11,3,7,novela,0.031179
+11,3,8,mujer,0.028599
+11,3,9,vivir,0.026487
+11,3,10,violencia,0.024532
+11,3,11,padre,0.024259
+11,3,12,madre,0.023905
+11,3,13,memoria,0.023773
+11,3,14,casa,0.02359
+11,3,15,mundo,0.02286
+11,4,1,colombiano siglo,0.267445
+11,4,2,siglo,0.259264
+11,4,3,xxi,0.253679
+11,4,4,siglo xxi,0.252886
+11,4,5,colombiano,0.143385
+11,4,6,literatura colombiano,0.128105
+11,4,7,xxi literatura,0.12356
+11,4,8,xxi colombiano,0.12356
+11,4,9,literatura,0.112283
+11,4,10,novela,0.106453
+11,4,11,novela colombiano,0.086362
+11,4,12,vida,0.04525
+11,4,13,cuento,0.04014
+11,4,14,historia,0.032509
+11,4,15,poesía,0.03099
+11,5,1,impuesto,0.111423
+11,5,2,tributario,0.098619
+11,5,3,recaudo,0.062072
+11,5,4,iva,0.050019
+11,5,5,comercio,0.046272
+11,5,6,colombia,0.038898
+11,5,7,industria comercio,0.038157
+11,5,8,contribuyente,0.037741
+11,5,9,impuesto industria,0.037615
+11,5,10,industria,0.033332
+11,5,11,ley,0.031105
+11,5,12,municipio,0.030284
+11,5,13,tributación,0.030222
+11,5,14,fiscal,0.029545
+11,5,15,recaudo impuesto,0.02924
+11,6,1,musical,0.09676
+11,6,2,música,0.069338
+11,6,3,interpretación,0.049135
+11,6,4,formación,0.041312
+11,6,5,teatral,0.040168
+11,6,6,obra,0.036084
+11,6,7,repertorio,0.03234
+11,6,8,actor,0.029392
+11,6,9,interpretativo,0.028829
+11,6,10,teatro,0.028623
+11,6,11,músico,0.027748
+11,6,12,entrenamiento,0.027678
+11,6,13,canto,0.026771
+11,6,14,creación,0.02623
+11,6,15,arte,0.02616
+11,7,1,modelo,0.075969
+11,7,2,dato,0.061326
+11,7,3,red,0.040773
+11,7,4,red neuronal,0.039361
+11,7,5,neuronal,0.039346
+11,7,6,clasificación,0.038402
+11,7,7,learning,0.037867
+11,7,8,machine,0.037524
+11,7,9,machine learning,0.036143
+11,7,10,aprendizaje,0.034993
+11,7,11,análisis,0.031798
+11,7,12,procesamiento,0.031296
+11,7,13,técnica,0.029969
+11,7,14,predictivo,0.027549
+11,7,15,algoritmo,0.024758
+11,8,1,diseño,0.03131
+11,8,2,empresa,0.02855
+11,8,3,sistema,0.027913
+11,8,4,colombia,0.027502
+11,8,5,desarrollo,0.025019
+11,8,6,gestión,0.024644
+11,8,7,control,0.023089
+11,8,8,análisis,0.020244
+11,8,9,implementación,0.020068
+11,8,10,sector,0.018612
+11,8,11,modelo,0.01861
+11,8,12,información,0.018114
+11,8,13,organización,0.017099
+11,8,14,organizacional,0.016807
+11,8,15,mercado,0.015933
+11,9,1,tributario,0.10049
+11,9,2,fiscal,0.090083
+11,9,3,impuesto,0.083547
+11,9,4,renta,0.078703
+11,9,5,impuesto renta,0.062813
+11,9,6,colombia,0.046444
+11,9,7,régimen,0.036707
+11,9,8,tributación,0.033439
+11,9,9,financiero,0.032695
+11,9,10,análisis,0.03222
+11,9,11,empresa,0.032157
+11,9,12,colombiano,0.02972
+11,9,13,evasión,0.029179
+11,9,14,ley,0.028936
+11,9,15,económico,0.028362
+11,10,1,social,0.061699
+11,10,2,comunicación,0.053736
+11,10,3,mujer,0.035939
+11,10,4,bogotá,0.032175
+11,10,5,colombia,0.031309
+11,10,6,comunicativo,0.026449
+11,10,7,representación,0.025602
+11,10,8,experiencia,0.025422
+11,10,9,medio,0.025081
+11,10,10,espacio,0.024408
+11,10,11,identidad,0.023615
+11,10,12,construcción,0.023152
+11,10,13,red,0.02291
+11,10,14,aspecto,0.022722
+11,10,15,género,0.022543
+12,0,1,educación,0.054385
+12,0,2,comunicación,0.048603
+12,0,3,social,0.037185
+12,0,4,educativo,0.037094
+12,0,5,experiencia,0.036251
+12,0,6,periodismo,0.033056
+12,0,7,bogotá,0.032695
+12,0,8,profesional,0.031492
+12,0,9,práctica,0.030884
+12,0,10,sistematización,0.028472
+12,0,11,colombia,0.028136
+12,0,12,educación superior,0.027211
+12,0,13,comunicativo,0.025978
+12,0,14,espacio,0.025565
+12,0,15,superior,0.025474
+12,1,1,gestión,0.058673
+12,1,2,empresa,0.052889
+12,1,3,colombia,0.034195
+12,1,4,control,0.032289
+12,1,5,seguridad,0.031726
+12,1,6,riesgo,0.031259
+12,1,7,sistema,0.030623
+12,1,8,organización,0.030279
+12,1,9,cundinamarca,0.029751
+12,1,10,plan,0.02748
+12,1,11,estratégico,0.02746
+12,1,12,control interno,0.027398
+12,1,13,interno,0.027273
+12,1,14,información,0.027115
+12,1,15,empresarial,0.026881
+12,2,1,tributario,0.098762
+12,2,2,impuesto,0.089153
+12,2,3,fiscal,0.065164
+12,2,4,renta,0.053227
+12,2,5,colombia,0.044987
+12,2,6,impuesto renta,0.039598
+12,2,7,análisis,0.031806
+12,2,8,ley,0.029803
+12,2,9,contribuyente,0.029623
+12,2,10,tributación,0.029426
+12,2,11,económico,0.027848
+12,2,12,evasión,0.027078
+12,2,13,régimen,0.026701
+12,2,14,colombiano,0.026632
+12,2,15,recaudo,0.026306
+12,3,1,teatral,0.114307
+12,3,2,teatro,0.113838
+12,3,3,actor,0.072701
+12,3,4,entrenamiento,0.0635
+12,3,5,arte,0.053539
+12,3,6,escénico,0.048786
+12,3,7,actoral,0.047652
+12,3,8,personaje,0.047068
+12,3,9,dirección colombiano,0.046372
+12,3,10,producción dirección,0.044911
+12,3,11,cuerpo,0.041748
+12,3,12,actuación,0.041745
+12,3,13,art,0.041471
+12,3,14,movimiento,0.041158
+12,3,15,art escénico,0.040846
+12,4,1,novela,0.076245
+12,4,2,él,0.055542
+12,4,3,madre,0.052618
+12,4,4,vida,0.051912
+12,4,5,historia,0.051722
+12,4,6,padre,0.048132
+12,4,7,muerte,0.039582
+12,4,8,decidir,0.035665
+12,4,9,vivir,0.032371
+12,4,10,descubrir,0.030889
+12,4,11,hijo,0.030857
+12,4,12,joven,0.030597
+12,4,13,familiar,0.030179
+12,4,14,casa,0.029374
+12,4,15,protagonista,0.028244
+12,5,1,musical,0.141224
+12,5,2,música,0.105063
+12,5,3,interpretación,0.061401
+12,5,4,repertorio,0.04685
+12,5,5,obra,0.043756
+12,5,6,formación,0.037487
+12,5,7,ópera,0.037169
+12,5,8,cantante,0.035636
+12,5,9,interpretativo,0.035444
+12,5,10,compositor,0.034067
+12,5,11,lírico,0.033813
+12,5,12,análisis,0.032457
+12,5,13,violín,0.031702
+12,5,14,técnico,0.03149
+12,5,15,músico,0.031286
+12,6,1,diseño,0.030072
+12,6,2,sistema,0.029363
+12,6,3,dato,0.024344
+12,6,4,modelo,0.022263
+12,6,5,aire,0.021652
+12,6,6,desarrollo,0.021223
+12,6,7,bogotá,0.019501
+12,6,8,calidad,0.019434
+12,6,9,colombia,0.017567
+12,6,10,costo,0.017559
+12,6,11,análisis,0.017021
+12,6,12,dispositivo,0.016686
+12,6,13,información,0.016473
+12,6,14,aplicación,0.015988
+12,6,15,material,0.015903
+12,7,1,modelo,0.080187
+12,7,2,dato,0.058371
+12,7,3,red,0.049656
+12,7,4,learning,0.049066
+12,7,5,red neuronal,0.04871
+12,7,6,neuronal,0.048697
+12,7,7,machine,0.048632
+12,7,8,clasificación,0.047488
+12,7,9,machine learning,0.046893
+12,7,10,aprendizaje,0.041127
+12,7,11,predictivo,0.034434
+12,7,12,procesamiento,0.032984
+12,7,13,análisis,0.031625
+12,7,14,procesamiento lenguaje,0.031119
+12,7,15,técnica,0.03088
+12,8,1,social,0.06716
+12,8,2,mujer,0.047048
+12,8,3,comunicación,0.043004
+12,8,4,representación,0.034692
+12,8,5,medio,0.029115
+12,8,6,colombia,0.02897
+12,8,7,identidad,0.028296
+12,8,8,digital,0.027935
+12,8,9,red,0.027432
+12,8,10,red social,0.02724
+12,8,11,género,0.025555
+12,8,12,discurso,0.02424
+12,8,13,aspecto,0.024234
+12,8,14,bogotá,0.023693
+12,8,15,cultural,0.022751
+12,9,1,agua,0.055102
+12,9,2,especie,0.05293
+12,9,3,suelo,0.038871
+12,9,4,ambiental,0.035899
+12,9,5,municipio,0.029767
+12,9,6,zona,0.028736
+12,9,7,cundinamarca,0.026239
+12,9,8,hídrico,0.026212
+12,9,9,diversidad,0.025962
+12,9,10,calidad,0.025636
+12,9,11,cultivo,0.024617
+12,9,12,alto,0.024491
+12,9,13,vegetal,0.023641
+12,9,14,tratamiento,0.023056
+12,9,15,agrícola,0.022915
+12,10,1,obra,0.06538
+12,10,2,cuento,0.062515
+12,10,3,personaje,0.048392
+12,10,4,vida,0.041416
+12,10,5,libro,0.033872
+12,10,6,mujer,0.031998
+12,10,7,poemario,0.027883
+12,10,8,cuerpo,0.026639
+12,10,9,literario,0.026054
+12,10,10,voz,0.025924
+12,10,11,vivir,0.025857
+12,10,12,historia,0.025409
+12,10,13,él,0.025289
+12,10,14,poema,0.024865
+12,10,15,ficción,0.024252
+12,11,1,colombiano siglo,0.267445
+12,11,2,siglo,0.259264
+12,11,3,xxi,0.253679
+12,11,4,siglo xxi,0.252886
+12,11,5,colombiano,0.143385
+12,11,6,literatura colombiano,0.128105
+12,11,7,xxi literatura,0.12356
+12,11,8,xxi colombiano,0.12356
+12,11,9,literatura,0.112283
+12,11,10,novela,0.106453
+12,11,11,novela colombiano,0.086362
+12,11,12,vida,0.04525
+12,11,13,cuento,0.04014
+12,11,14,historia,0.032509
+12,11,15,poesía,0.03099

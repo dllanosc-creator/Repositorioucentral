@@ -1,0 +1,76 @@
+﻿k,cluster_kmeans,etiqueta_terminos,documentos,porcentaje,programas,facultades,facultad_predominante,anio_min,anio_max,topico_nmf_predominante,porcentaje_topico_nmf
+3,0,social · colombiano · mujer,442,36.9,19,7,Escuela de Artes - EA,2018,2026,"Narrativa, memoria, vida y violencia",31.9
+3,1,modelo · dato · sistema,566,47.2,20,7,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",33.7
+3,2,tributario · impuesto · fiscal,191,15.9,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,96.3
+4,0,modelo · dato · sistema,544,45.4,19,6,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",35.1
+4,1,tributario · impuesto · fiscal,193,16.1,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,95.9
+4,2,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+4,3,social · mujer · comunicación,428,35.7,20,7,Escuela de Artes - EA,2018,2026,"Comunicación, sociedad e identidad",33.6
+5,0,ambiental · agua · sistema,294,24.5,17,6,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",61.9
+5,1,tributario · impuesto · fiscal,189,15.8,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,96.8
+5,2,social · mujer · comunicación,429,35.8,22,7,Escuela de Artes - EA,2018,2026,"Comunicación, sociedad e identidad",33.1
+5,3,modelo · dato · empresa,253,21.1,16,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,Analítica de datos e inteligencia artificial,50.6
+5,4,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+6,0,social · mujer · comunicación,339,28.3,21,8,Escuela de Comunicación Estratégica y Publicidad - ECEP,2018,2026,"Comunicación, sociedad e identidad",42.8
+6,1,tributario · impuesto · fiscal,190,15.8,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,96.8
+6,2,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+6,3,modelo · dato · red,134,11.2,10,3,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,91.0
+6,4,sistema · diseño · colombia,404,33.7,18,6,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",47.0
+6,5,musical · música · teatro,98,8.2,7,3,Escuela de Artes - EA,2018,2025,"Música, teatro y formación artística",91.8
+7,0,obra · musical · personaje,209,17.4,7,2,Escuela de Artes - EA,2018,2025,"Narrativa, memoria, vida y violencia",54.1
+7,1,tributario · impuesto · fiscal,184,15.3,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,97.3
+7,2,especie · agua · suelo,167,13.9,11,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",89.8
+7,3,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+7,4,social · comunicación · mujer,206,17.2,22,8,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",67.5
+7,5,modelo · dato · red,125,10.4,9,2,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,96.0
+7,6,sistema · diseño · empresa,274,22.9,23,8,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",57.3
+8,0,agua · especie · ambiental,189,15.8,11,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",86.8
+8,1,tributario · impuesto · fiscal,193,16.1,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,96.4
+8,2,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+8,3,musical · música · colombia,151,12.6,23,8,Escuela de Artes - EA,2018,2025,"Música, teatro y formación artística",53.6
+8,4,comunicación · social · mujer,152,12.7,10,7,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",78.9
+8,5,sistema · diseño · empresa,221,18.4,18,6,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",67.4
+8,6,modelo · dato · red,122,10.2,8,2,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,95.1
+8,7,personaje · vida · obra,137,11.4,8,4,Escuela de Artes - EA,2018,2025,"Narrativa, memoria, vida y violencia",87.6
+9,0,modelo · dato · red neuronal,98,8.2,7,1,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,95.9
+9,1,musical · música · interpretación,66,5.5,10,3,Escuela de Artes - EA,2019,2025,"Música, teatro y formación artística",84.8
+9,2,sistema · diseño · empresa,238,19.8,20,7,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",62.2
+9,3,tributario · impuesto · fiscal,183,15.3,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,97.8
+9,4,vida · cuento · obra,122,10.2,7,4,Escuela de Artes - EA,2018,2025,"Narrativa, memoria, vida y violencia",98.4
+9,5,social · comunicación · mujer,207,17.3,21,8,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",68.6
+9,6,ambiental · agua · especie,204,17.0,13,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",81.4
+9,7,teatral · teatro · actor,47,3.9,4,2,Escuela de Artes - EA,2018,2024,"Música, teatro y formación artística",87.2
+9,8,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+10,0,sistema · diseño · empresa,158,13.2,18,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",79.7
+10,1,personaje · obra · vida,153,12.8,7,3,Escuela de Artes - EA,2018,2025,"Narrativa, memoria, vida y violencia",74.5
+10,2,agua · ambiental · especie,180,15.0,14,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",93.3
+10,3,modelo · dato · red,145,12.1,11,2,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,85.5
+10,4,tributario · impuesto · fiscal,175,14.6,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,98.9
+10,5,comunicación · social · derecho,114,9.5,19,8,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",62.3
+10,6,bogotá · bogotá colombia · ciudad,99,8.3,19,7,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2025,"Calidad del aire, contaminación y ciudad",56.6
+10,7,mujer · social · representación,77,6.4,12,5,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",72.7
+10,8,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+10,9,musical · música · interpretación,64,5.3,7,3,Escuela de Artes - EA,2019,2026,"Música, teatro y formación artística",93.8
+11,0,seguridad · covid · pandemia,25,2.1,12,6,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,"Gestión, sistemas y seguridad de la información",64.0
+11,1,especie · bogotá · diversidad,105,8.8,10,3,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Ambiente, agua y biodiversidad",69.5
+11,2,agua · ambiental · suelo,102,8.5,11,4,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2025,"Ambiente, agua y biodiversidad",95.1
+11,3,vida · obra · personaje,135,11.3,7,3,Escuela de Artes - EA,2018,2025,"Narrativa, memoria, vida y violencia",91.9
+11,4,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0
+11,5,impuesto · tributario · recaudo,71,5.9,2,2,Escuela de Negocios - ENEX,2020,2025,Tributación e impuestos,93.0
+11,6,musical · música · interpretación,86,7.2,7,2,Escuela de Artes - EA,2018,2025,"Música, teatro y formación artística",100.0
+11,7,modelo · dato · red,142,11.8,10,3,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,90.8
+11,8,diseño · empresa · sistema,218,18.2,21,7,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",63.3
+11,9,tributario · fiscal · impuesto,104,8.7,3,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,100.0
+11,10,social · comunicación · mujer,177,14.8,17,7,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",74.6
+12,0,educación · comunicación · social,79,6.6,21,8,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2025,"Comunicación, sociedad e identidad",50.6
+12,1,gestión · empresa · colombia,94,7.8,16,5,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",73.4
+12,2,tributario · impuesto · fiscal,182,15.2,4,2,Escuela de Negocios - ENEX,2020,2026,Tributación e impuestos,98.4
+12,3,teatral · teatro · actor,36,3.0,3,2,Escuela de Artes - EA,2018,2024,"Música, teatro y formación artística",83.3
+12,4,novela · madre · vida,47,3.9,3,1,Escuela de Artes - EA,2018,2025,"Narrativa, memoria, vida y violencia",100.0
+12,5,musical · música · interpretación,57,4.8,5,3,Escuela de Artes - EA,2019,2025,"Música, teatro y formación artística",96.5
+12,6,diseño · sistema · dato,221,18.4,20,6,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2026,"Gestión, sistemas y seguridad de la información",37.1
+12,7,modelo · dato · red,112,9.3,7,2,Facultad de Ingeniería y Ciencias Básicas - FICB,2021,2025,Analítica de datos e inteligencia artificial,95.5
+12,8,social · mujer · comunicación,137,11.4,19,8,Escuela de Comunicación Estratégica y Publicidad - ECEP,2020,2026,"Comunicación, sociedad e identidad",70.8
+12,9,agua · especie · suelo,124,10.3,8,4,Facultad de Ingeniería y Ciencias Básicas - FICB,2020,2025,"Ambiente, agua y biodiversidad",96.0
+12,10,obra · cuento · personaje,76,6.3,9,5,Escuela de Artes - EA,2021,2025,"Narrativa, memoria, vida y violencia",88.2
+12,11,colombiano siglo · xxi · literatura colombiano,34,2.8,3,1,Escuela de Artes - EA,2020,2025,Literatura colombiana contemporánea,100.0

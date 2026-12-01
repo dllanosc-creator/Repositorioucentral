@@ -1,0 +1,559 @@
+﻿k,cluster_kmeans,programa_academico,documentos,ranking_cluster
+3,0,carrera de comunicación social y periodismo,114,1
+3,0,carrera de creación literaria,66,2
+3,0,maestría en creación literaria,66,3
+3,0,carrera de estudios musicales,54,4
+3,0,carrera de arte dramático,38,5
+3,0,carrera de cine,28,6
+3,0,carrera de trabajo social,22,7
+3,0,carrera de publicidad,13,8
+3,0,carrera de derecho,11,9
+3,0,maestría en intervención en sistemas humanos,8,10
+3,1,maestría en analítica de datos,131,1
+3,1,carrera de ingeniería ambiental,100,2
+3,1,carrera de biología,69,3
+3,1,carrera de ingeniería industrial,51,4
+3,1,maestría en bioingeniería y nanotecnología,35,5
+3,1,carrera de ingeniería mecánica,34,6
+3,1,maestría en gestión de organizaciones,33,7
+3,1,carrera de ingeniería electrónica,28,8
+3,1,carrera de ingeniería de sistemas,17,9
+3,1,maestría en aseguramiento y auditoria de información (virtual),13,10
+3,2,maestría en tributación,182,1
+3,2,carrera de derecho,6,2
+3,2,maestría en aseguramiento y auditoria de información (virtual),2,3
+3,2,carrera de economía,1,4
+4,0,maestría en analítica de datos,130,1
+4,0,carrera de ingeniería ambiental,100,2
+4,0,carrera de biología,71,3
+4,0,carrera de ingeniería industrial,50,4
+4,0,carrera de ingeniería mecánica,34,5
+4,0,maestría en bioingeniería y nanotecnología,34,6
+4,0,maestría en gestión de organizaciones,31,7
+4,0,carrera de ingeniería electrónica,28,8
+4,0,carrera de ingeniería de sistemas,17,9
+4,0,maestría en aseguramiento y auditoria de información (virtual),13,10
+4,1,maestría en tributación,183,1
+4,1,carrera de derecho,7,2
+4,1,maestría en aseguramiento y auditoria de información (virtual),2,3
+4,1,carrera de economía,1,4
+4,2,carrera de creación literaria,25,1
+4,2,maestría en creación literaria,8,2
+4,2,carrera de estudios musicales,1,3
+4,3,carrera de comunicación social y periodismo,118,1
+4,3,maestría en creación literaria,58,2
+4,3,carrera de estudios musicales,54,3
+4,3,carrera de creación literaria,41,4
+4,3,carrera de arte dramático,38,5
+4,3,carrera de cine,28,6
+4,3,carrera de trabajo social,22,7
+4,3,carrera de publicidad,20,8
+4,3,carrera de derecho,11,9
+4,3,maestría en intervención en sistemas humanos,9,10
+5,0,carrera de ingeniería ambiental,95,1
+5,0,carrera de biología,67,2
+5,0,maestría en bioingeniería y nanotecnología,34,3
+5,0,carrera de ingeniería mecánica,32,4
+5,0,carrera de ingeniería electrónica,24,5
+5,0,carrera de ingeniería industrial,13,6
+5,0,carrera de economía,7,7
+5,0,carrera de ingeniería de sistemas,5,8
+5,0,maestría en analítica de datos,5,9
+5,0,carrera de matemáticas,4,10
+5,1,maestría en tributación,182,1
+5,1,carrera de derecho,5,2
+5,1,carrera de economía,1,3
+5,1,maestría en aseguramiento y auditoria de información (virtual),1,4
+5,2,carrera de comunicación social y periodismo,117,1
+5,2,maestría en creación literaria,58,2
+5,2,carrera de estudios musicales,54,3
+5,2,carrera de creación literaria,41,4
+5,2,carrera de arte dramático,38,5
+5,2,carrera de cine,28,6
+5,2,carrera de trabajo social,22,7
+5,2,carrera de publicidad,18,8
+5,2,carrera de derecho,12,9
+5,2,maestría en intervención en sistemas humanos,9,10
+5,3,maestría en analítica de datos,124,1
+5,3,carrera de ingeniería industrial,37,2
+5,3,maestría en gestión de organizaciones,30,3
+5,3,maestría en aseguramiento y auditoria de información (virtual),13,4
+5,3,carrera de ingeniería de sistemas,11,5
+5,3,carrera de ingeniería ambiental,5,6
+5,3,maestría en economía aplicada al desarrollo,5,7
+5,3,carrera de administración de empresas,4,8
+5,3,carrera de derecho,4,9
+5,3,carrera de ingeniería electrónica,4,10
+5,4,carrera de creación literaria,25,1
+5,4,maestría en creación literaria,8,2
+5,4,carrera de estudios musicales,1,3
+6,0,carrera de comunicación social y periodismo,118,1
+6,0,maestría en creación literaria,56,2
+6,0,carrera de creación literaria,41,3
+6,0,carrera de cine,23,4
+6,0,carrera de publicidad,21,5
+6,0,carrera de trabajo social,21,6
+6,0,carrera de derecho,12,7
+6,0,maestría en intervención en sistemas humanos,9,8
+6,0,maestría en gestión de organizaciones,7,9
+6,0,maestría en investigación en problemas sociales contemporáneos,7,10
+6,1,maestría en tributación,182,1
+6,1,carrera de derecho,6,2
+6,1,carrera de economía,1,3
+6,1,maestría en aseguramiento y auditoria de información (virtual),1,4
+6,2,carrera de creación literaria,25,1
+6,2,maestría en creación literaria,8,2
+6,2,carrera de estudios musicales,1,3
+6,3,maestría en analítica de datos,117,1
+6,3,carrera de ingeniería industrial,3,2
+6,3,carrera de matemáticas,3,3
+6,3,maestría en gestión de organizaciones,3,4
+6,3,carrera de ingeniería electrónica,2,5
+6,3,carrera de ingeniería ambiental,2,6
+6,3,carrera de ingeniería mecánica,1,7
+6,3,carrera de ingeniería de sistemas,1,8
+6,3,maestría en economía aplicada al desarrollo,1,9
+6,3,maestría en bioingeniería y nanotecnología,1,10
+6,4,carrera de ingeniería ambiental,98,1
+6,4,carrera de biología,69,2
+6,4,carrera de ingeniería industrial,47,3
+6,4,maestría en bioingeniería y nanotecnología,34,4
+6,4,carrera de ingeniería mecánica,33,5
+6,4,carrera de ingeniería electrónica,26,6
+6,4,maestría en gestión de organizaciones,25,7
+6,4,carrera de ingeniería de sistemas,16,8
+6,4,maestría en aseguramiento y auditoria de información (virtual),13,9
+6,4,maestría en analítica de datos,11,10
+6,5,carrera de estudios musicales,52,1
+6,5,carrera de arte dramático,36,2
+6,5,carrera de cine,5,3
+6,5,maestría en creación literaria,2,4
+6,5,carrera de comunicación social y periodismo,1,5
+6,5,maestría en estudios musicales,1,6
+6,5,carrera de trabajo social,1,7
+7,0,carrera de estudios musicales,51,1
+7,0,maestría en creación literaria,48,2
+7,0,carrera de creación literaria,40,3
+7,0,carrera de arte dramático,37,4
+7,0,carrera de cine,27,5
+7,0,carrera de comunicación social y periodismo,5,6
+7,0,maestría en estudios musicales,1,7
+7,1,maestría en tributación,179,1
+7,1,carrera de derecho,3,2
+7,1,carrera de economía,1,3
+7,1,maestría en aseguramiento y auditoria de información (virtual),1,4
+7,2,carrera de biología,68,1
+7,2,carrera de ingeniería ambiental,58,2
+7,2,maestría en bioingeniería y nanotecnología,24,3
+7,2,carrera de economía,4,4
+7,2,carrera de comunicación social y periodismo,2,5
+7,2,carrera de ingeniería electrónica,2,6
+7,2,maestría en economía aplicada al desarrollo,2,7
+7,2,carrera de ingeniería mecánica,2,8
+7,2,maestría en analítica de datos,2,9
+7,2,maestría en tributación,2,10
+7,3,carrera de creación literaria,25,1
+7,3,maestría en creación literaria,8,2
+7,3,carrera de estudios musicales,1,3
+7,4,carrera de comunicación social y periodismo,107,1
+7,4,carrera de trabajo social,21,2
+7,4,carrera de publicidad,16,3
+7,4,carrera de derecho,15,4
+7,4,maestría en creación literaria,9,5
+7,4,maestría en intervención en sistemas humanos,8,6
+7,4,maestría en investigación en problemas sociales contemporáneos,7,7
+7,4,carrera de contaduría pública,3,8
+7,4,carrera de ingeniería industrial,3,9
+7,4,maestría en analítica de datos,3,10
+7,5,maestría en analítica de datos,110,1
+7,5,carrera de ingeniería ambiental,3,2
+7,5,carrera de ingeniería electrónica,2,3
+7,5,carrera de ingeniería industrial,2,4
+7,5,carrera de matemáticas,2,5
+7,5,carrera de ingeniería de sistemas,2,6
+7,5,maestría en bioingeniería y nanotecnología,2,7
+7,5,carrera de ingeniería mecánica,1,8
+7,5,maestría en economía aplicada al desarrollo,1,9
+7,6,carrera de ingeniería industrial,48,1
+7,6,carrera de ingeniería ambiental,39,2
+7,6,maestría en gestión de organizaciones,33,3
+7,6,carrera de ingeniería mecánica,31,4
+7,6,carrera de ingeniería electrónica,24,5
+7,6,maestría en analítica de datos,17,6
+7,6,carrera de ingeniería de sistemas,15,7
+7,6,maestría en aseguramiento y auditoria de información (virtual),13,8
+7,6,maestría en bioingeniería y nanotecnología,9,9
+7,6,carrera de comunicación social y periodismo,7,10
+8,0,carrera de ingeniería ambiental,81,1
+8,0,carrera de biología,68,2
+8,0,maestría en bioingeniería y nanotecnología,23,3
+8,0,carrera de ingeniería mecánica,4,4
+8,0,carrera de comunicación social y periodismo,3,5
+8,0,carrera de ingeniería electrónica,2,6
+8,0,maestría en economía aplicada al desarrollo,2,7
+8,0,carrera de ingeniería industrial,2,8
+8,0,carrera de economía,2,9
+8,0,maestría en analítica de datos,1,10
+8,1,maestría en tributación,182,1
+8,1,carrera de derecho,7,2
+8,1,carrera de economía,2,3
+8,1,maestría en aseguramiento y auditoria de información (virtual),2,4
+8,2,carrera de creación literaria,25,1
+8,2,maestría en creación literaria,8,2
+8,2,carrera de estudios musicales,1,3
+8,3,carrera de estudios musicales,53,1
+8,3,carrera de arte dramático,23,2
+8,3,carrera de derecho,12,3
+8,3,carrera de trabajo social,11,4
+8,3,carrera de comunicación social y periodismo,10,5
+8,3,maestría en gestión de organizaciones,5,6
+8,3,carrera de contaduría pública,4,7
+8,3,maestría en intervención en sistemas humanos,4,8
+8,3,maestría en analítica de datos,4,9
+8,3,carrera de cine,3,10
+8,4,carrera de comunicación social y periodismo,107,1
+8,4,carrera de publicidad,20,2
+8,4,carrera de trabajo social,11,3
+8,4,maestría en intervención en sistemas humanos,4,4
+8,4,maestría en investigación en problemas sociales contemporáneos,4,5
+8,4,carrera de creación literaria,2,6
+8,4,carrera de administración de empresas,1,7
+8,4,carrera de cine,1,8
+8,4,maestría en gestión de organizaciones,1,9
+8,4,maestría en analítica de datos,1,10
+8,5,carrera de ingeniería industrial,45,1
+8,5,carrera de ingeniería mecánica,29,2
+8,5,maestría en gestión de organizaciones,29,3
+8,5,carrera de ingeniería electrónica,24,4
+8,5,maestría en analítica de datos,18,5
+8,5,carrera de ingeniería ambiental,17,6
+8,5,carrera de ingeniería de sistemas,15,7
+8,5,maestría en aseguramiento y auditoria de información (virtual),13,8
+8,5,maestría en bioingeniería y nanotecnología,6,9
+8,5,carrera de economía,5,10
+8,6,maestría en analítica de datos,108,1
+8,6,carrera de ingeniería industrial,3,2
+8,6,carrera de matemáticas,3,3
+8,6,carrera de ingeniería electrónica,2,4
+8,6,carrera de ingeniería ambiental,2,5
+8,6,maestría en bioingeniería y nanotecnología,2,6
+8,6,carrera de ingeniería de sistemas,1,7
+8,6,maestría en economía aplicada al desarrollo,1,8
+8,7,maestría en creación literaria,55,1
+8,7,carrera de creación literaria,38,2
+8,7,carrera de cine,23,3
+8,7,carrera de arte dramático,15,4
+8,7,carrera de estudios musicales,2,5
+8,7,maestría en bioingeniería y nanotecnología,2,6
+8,7,maestría en intervención en sistemas humanos,1,7
+8,7,carrera de comunicación social y periodismo,1,8
+9,0,maestría en analítica de datos,88,1
+9,0,carrera de ingeniería electrónica,2,2
+9,0,carrera de ingeniería industrial,2,3
+9,0,carrera de matemáticas,2,4
+9,0,carrera de ingeniería ambiental,2,5
+9,0,carrera de ingeniería de sistemas,1,6
+9,0,maestría en bioingeniería y nanotecnología,1,7
+9,1,carrera de estudios musicales,46,1
+9,1,maestría en bioingeniería y nanotecnología,8,2
+9,1,carrera de comunicación social y periodismo,5,3
+9,1,carrera de publicidad,1,4
+9,1,maestría en estudios musicales,1,5
+9,1,maestría en creación literaria,1,6
+9,1,carrera de arte dramático,1,7
+9,1,carrera de creación literaria,1,8
+9,1,maestría en analítica de datos,1,9
+9,1,carrera de biología,1,10
+9,2,carrera de ingeniería industrial,42,1
+9,2,maestría en analítica de datos,38,2
+9,2,carrera de ingeniería mecánica,31,3
+9,2,maestría en gestión de organizaciones,28,4
+9,2,carrera de ingeniería electrónica,22,5
+9,2,carrera de ingeniería de sistemas,14,6
+9,2,maestría en aseguramiento y auditoria de información (virtual),13,7
+9,2,maestría en bioingeniería y nanotecnología,12,8
+9,2,carrera de derecho,7,9
+9,2,maestría en tributación,5,10
+9,3,maestría en tributación,179,1
+9,3,carrera de derecho,2,2
+9,3,carrera de economía,1,3
+9,3,maestría en aseguramiento y auditoria de información (virtual),1,4
+9,4,maestría en creación literaria,56,1
+9,4,carrera de creación literaria,39,2
+9,4,carrera de cine,21,3
+9,4,carrera de comunicación social y periodismo,2,4
+9,4,carrera de arte dramático,2,5
+9,4,maestría en intervención en sistemas humanos,1,6
+9,4,carrera de biología,1,7
+9,5,carrera de comunicación social y periodismo,109,1
+9,5,carrera de trabajo social,20,2
+9,5,carrera de publicidad,17,3
+9,5,carrera de derecho,13,4
+9,5,maestría en intervención en sistemas humanos,8,5
+9,5,maestría en investigación en problemas sociales contemporáneos,7,6
+9,5,carrera de ingeniería industrial,5,7
+9,5,maestría en gestión de organizaciones,5,8
+9,5,carrera de contaduría pública,4,9
+9,5,maestría en analítica de datos,4,10
+9,6,carrera de ingeniería ambiental,95,1
+9,6,carrera de biología,64,2
+9,6,maestría en bioingeniería y nanotecnología,14,3
+9,6,carrera de economía,7,4
+9,6,carrera de ingeniería industrial,4,5
+9,6,carrera de ingeniería electrónica,4,6
+9,6,carrera de comunicación social y periodismo,3,7
+9,6,carrera de ingeniería mecánica,3,8
+9,6,maestría en economía aplicada al desarrollo,3,9
+9,6,maestría en gestión de organizaciones,2,10
+9,7,carrera de arte dramático,34,1
+9,7,carrera de estudios musicales,7,2
+9,7,carrera de cine,5,3
+9,7,carrera de trabajo social,1,4
+9,8,carrera de creación literaria,25,1
+9,8,maestría en creación literaria,8,2
+9,8,carrera de estudios musicales,1,3
+10,0,carrera de ingeniería industrial,37,1
+10,0,carrera de ingeniería mecánica,26,2
+10,0,maestría en gestión de organizaciones,20,3
+10,0,carrera de ingeniería electrónica,19,4
+10,0,carrera de ingeniería de sistemas,13,5
+10,0,maestría en aseguramiento y auditoria de información (virtual),9,6
+10,0,maestría en analítica de datos,6,7
+10,0,maestría en bioingeniería y nanotecnología,5,8
+10,0,carrera de biología,4,9
+10,0,carrera de matemáticas,4,10
+10,1,maestría en creación literaria,52,1
+10,1,carrera de creación literaria,37,2
+10,1,carrera de arte dramático,33,3
+10,1,carrera de cine,25,4
+10,1,carrera de comunicación social y periodismo,4,5
+10,1,maestría en intervención en sistemas humanos,1,6
+10,1,carrera de estudios musicales,1,7
+10,2,carrera de ingeniería ambiental,73,1
+10,2,carrera de biología,59,2
+10,2,maestría en bioingeniería y nanotecnología,20,3
+10,2,carrera de economía,5,4
+10,2,carrera de ingeniería mecánica,5,5
+10,2,carrera de ingeniería electrónica,4,6
+10,2,carrera de ingeniería industrial,3,7
+10,2,maestría en economía aplicada al desarrollo,3,8
+10,2,maestría en tributación,3,9
+10,2,carrera de comunicación social y periodismo,1,10
+10,3,maestría en analítica de datos,120,1
+10,3,maestría en bioingeniería y nanotecnología,9,2
+10,3,carrera de ingeniería industrial,4,3
+10,3,carrera de ingeniería electrónica,3,4
+10,3,carrera de matemáticas,2,5
+10,3,carrera de ingeniería ambiental,2,6
+10,3,carrera de ingeniería de sistemas,1,7
+10,3,maestría en economía aplicada al desarrollo,1,8
+10,3,carrera de biología,1,9
+10,3,maestría en aseguramiento y auditoria de información (virtual),1,10
+10,4,maestría en tributación,172,1
+10,4,carrera de economía,1,2
+10,4,carrera de derecho,1,3
+10,4,maestría en aseguramiento y auditoria de información (virtual),1,4
+10,5,carrera de comunicación social y periodismo,43,1
+10,5,carrera de derecho,19,2
+10,5,carrera de trabajo social,14,3
+10,5,maestría en intervención en sistemas humanos,7,4
+10,5,carrera de publicidad,6,5
+10,5,maestría en gestión de organizaciones,4,6
+10,5,carrera de administración de empresas,3,7
+10,5,carrera de estudios musicales,3,8
+10,5,carrera de contaduría pública,2,9
+10,5,carrera de matemáticas,2,10
+10,6,carrera de ingeniería ambiental,23,1
+10,6,carrera de comunicación social y periodismo,21,2
+10,6,maestría en gestión de organizaciones,10,3
+10,6,carrera de ingeniería industrial,8,4
+10,6,carrera de publicidad,5,5
+10,6,carrera de biología,5,6
+10,6,maestría en tributación,4,7
+10,6,carrera de arte dramático,3,8
+10,6,carrera de ingeniería mecánica,3,9
+10,6,maestría en analítica de datos,3,10
+10,7,carrera de comunicación social y periodismo,42,1
+10,7,carrera de publicidad,8,2
+10,7,carrera de trabajo social,8,3
+10,7,carrera de creación literaria,4,4
+10,7,maestría en creación literaria,4,5
+10,7,maestría en investigación en problemas sociales contemporáneos,3,6
+10,7,carrera de cine,3,7
+10,7,carrera de arte dramático,1,8
+10,7,carrera de economía,1,9
+10,7,carrera de biología,1,10
+10,8,carrera de creación literaria,25,1
+10,8,maestría en creación literaria,8,2
+10,8,carrera de estudios musicales,1,3
+10,9,carrera de estudios musicales,51,1
+10,9,carrera de comunicación social y periodismo,8,2
+10,9,carrera de publicidad,1,3
+10,9,maestría en estudios musicales,1,4
+10,9,maestría en creación literaria,1,5
+10,9,carrera de arte dramático,1,6
+10,9,maestría en analítica de datos,1,7
+11,0,carrera de ingeniería de sistemas,9,1
+11,0,carrera de arte dramático,2,2
+11,0,carrera de comunicación social y periodismo,2,3
+11,0,carrera de ingeniería industrial,2,4
+11,0,carrera de ingeniería ambiental,2,5
+11,0,maestría en intervención en sistemas humanos,2,6
+11,0,carrera de ingeniería mecánica,1,7
+11,0,carrera de publicidad,1,8
+11,0,carrera de matemáticas,1,9
+11,0,maestría en analítica de datos,1,10
+11,1,carrera de biología,61,1
+11,1,carrera de ingeniería ambiental,20,2
+11,1,maestría en bioingeniería y nanotecnología,14,3
+11,1,carrera de ingeniería industrial,2,4
+11,1,carrera de ingeniería mecánica,2,5
+11,1,carrera de economía,2,6
+11,1,carrera de ingeniería electrónica,1,7
+11,1,carrera de matemáticas,1,8
+11,1,maestría en analítica de datos,1,9
+11,1,carrera de cine,1,10
+11,2,carrera de ingeniería ambiental,67,1
+11,2,carrera de biología,10,2
+11,2,carrera de ingeniería mecánica,7,3
+11,2,maestría en bioingeniería y nanotecnología,7,4
+11,2,carrera de ingeniería electrónica,4,5
+11,2,maestría en economía aplicada al desarrollo,2,6
+11,2,carrera de comunicación social y periodismo,1,7
+11,2,carrera de ingeniería de sistemas,1,8
+11,2,carrera de ingeniería industrial,1,9
+11,2,maestría en analítica de datos,1,10
+11,3,maestría en creación literaria,56,1
+11,3,carrera de creación literaria,39,2
+11,3,carrera de cine,26,3
+11,3,carrera de arte dramático,9,4
+11,3,carrera de comunicación social y periodismo,3,5
+11,3,maestría en intervención en sistemas humanos,1,6
+11,3,carrera de estudios musicales,1,7
+11,4,carrera de creación literaria,25,1
+11,4,maestría en creación literaria,8,2
+11,4,carrera de estudios musicales,1,3
+11,5,maestría en tributación,70,1
+11,5,carrera de economía,1,2
+11,6,carrera de estudios musicales,53,1
+11,6,carrera de arte dramático,24,2
+11,6,carrera de comunicación social y periodismo,5,3
+11,6,carrera de publicidad,1,4
+11,6,maestría en estudios musicales,1,5
+11,6,maestría en creación literaria,1,6
+11,6,carrera de creación literaria,1,7
+11,7,maestría en analítica de datos,120,1
+11,7,carrera de ingeniería industrial,6,2
+11,7,carrera de matemáticas,3,3
+11,7,carrera de ingeniería ambiental,3,4
+11,7,maestría en bioingeniería y nanotecnología,3,5
+11,7,carrera de ingeniería electrónica,2,6
+11,7,carrera de ingeniería de sistemas,2,7
+11,7,carrera de ingeniería mecánica,1,8
+11,7,maestría en economía aplicada al desarrollo,1,9
+11,7,maestría en gestión de organizaciones,1,10
+11,8,carrera de ingeniería industrial,40,1
+11,8,maestría en gestión de organizaciones,31,2
+11,8,carrera de ingeniería mecánica,23,3
+11,8,carrera de ingeniería electrónica,21,4
+11,8,carrera de derecho,17,5
+11,8,maestría en tributación,14,6
+11,8,maestría en aseguramiento y auditoria de información (virtual),14,7
+11,8,maestría en bioingeniería y nanotecnología,10,8
+11,8,carrera de ingeniería ambiental,8,9
+11,8,maestría en analítica de datos,7,10
+11,9,maestría en tributación,101,1
+11,9,carrera de derecho,2,2
+11,9,maestría en aseguramiento y auditoria de información (virtual),1,3
+11,10,carrera de comunicación social y periodismo,107,1
+11,10,carrera de trabajo social,20,2
+11,10,carrera de publicidad,17,3
+11,10,maestría en investigación en problemas sociales contemporáneos,7,4
+11,10,maestría en intervención en sistemas humanos,6,5
+11,10,maestría en gestión de organizaciones,3,6
+11,10,carrera de derecho,3,7
+11,10,carrera de arte dramático,2,8
+11,10,carrera de matemáticas,2,9
+11,10,carrera de ingeniería industrial,2,10
+12,0,carrera de comunicación social y periodismo,28,1
+12,0,carrera de trabajo social,11,2
+12,0,maestría en intervención en sistemas humanos,7,3
+12,0,maestría en gestión de organizaciones,5,4
+12,0,carrera de estudios musicales,5,5
+12,0,maestría en analítica de datos,5,6
+12,0,maestría en investigación en problemas sociales contemporáneos,3,7
+12,0,carrera de publicidad,2,8
+12,0,carrera de contaduría pública,1,9
+12,0,maestría en bioingeniería y nanotecnología,1,10
+12,1,maestría en gestión de organizaciones,22,1
+12,1,carrera de ingeniería industrial,12,2
+12,1,maestría en aseguramiento y auditoria de información (virtual),12,3
+12,1,carrera de ingeniería ambiental,11,4
+12,1,carrera de ingeniería de sistemas,10,5
+12,1,maestría en tributación,9,6
+12,1,carrera de comunicación social y periodismo,4,7
+12,1,carrera de administración de empresas,3,8
+12,1,maestría en economía aplicada al desarrollo,2,9
+12,1,carrera de economía,2,10
+12,2,maestría en tributación,173,1
+12,2,carrera de derecho,7,2
+12,2,carrera de economía,1,3
+12,2,maestría en aseguramiento y auditoria de información (virtual),1,4
+12,3,carrera de arte dramático,30,1
+12,3,carrera de cine,5,2
+12,3,carrera de trabajo social,1,3
+12,4,maestría en creación literaria,21,1
+12,4,carrera de cine,13,2
+12,4,carrera de creación literaria,13,3
+12,5,carrera de estudios musicales,48,1
+12,5,carrera de comunicación social y periodismo,6,2
+12,5,carrera de publicidad,1,3
+12,5,maestría en creación literaria,1,4
+12,5,maestría en analítica de datos,1,5
+12,6,carrera de ingeniería industrial,34,1
+12,6,carrera de ingeniería mecánica,32,2
+12,6,maestría en bioingeniería y nanotecnología,29,3
+12,6,carrera de ingeniería ambiental,28,4
+12,6,carrera de ingeniería electrónica,25,5
+12,6,maestría en analítica de datos,22,6
+12,6,carrera de biología,12,7
+12,6,maestría en gestión de organizaciones,7,8
+12,6,carrera de matemáticas,5,9
+12,6,carrera de ingeniería de sistemas,5,10
+12,7,maestría en analítica de datos,101,1
+12,7,carrera de matemáticas,3,2
+12,7,carrera de ingeniería electrónica,2,3
+12,7,carrera de ingeniería industrial,2,4
+12,7,carrera de ingeniería ambiental,2,5
+12,7,carrera de ingeniería de sistemas,1,6
+12,7,maestría en economía aplicada al desarrollo,1,7
+12,8,carrera de comunicación social y periodismo,79,1
+12,8,carrera de publicidad,14,2
+12,8,carrera de trabajo social,10,3
+12,8,carrera de derecho,8,4
+12,8,maestría en investigación en problemas sociales contemporáneos,4,5
+12,8,carrera de ingeniería industrial,3,6
+12,8,carrera de creación literaria,3,7
+12,8,carrera de contaduría pública,2,8
+12,8,maestría en intervención en sistemas humanos,2,9
+12,8,carrera de cine,2,10
+12,9,carrera de ingeniería ambiental,59,1
+12,9,carrera de biología,54,2
+12,9,maestría en bioingeniería y nanotecnología,5,3
+12,9,maestría en economía aplicada al desarrollo,2,4
+12,9,carrera de comunicación social y periodismo,1,5
+12,9,carrera de ingeniería mecánica,1,6
+12,9,carrera de ingeniería industrial,1,7
+12,9,carrera de economía,1,8
+12,10,maestría en creación literaria,34,1
+12,10,carrera de creación literaria,24,2
+12,10,carrera de cine,7,3
+12,10,carrera de arte dramático,6,4
+12,10,carrera de comunicación social y periodismo,1,5
+12,10,carrera de estudios musicales,1,6
+12,10,carrera de biología,1,7
+12,10,carrera de derecho,1,8
+12,10,maestría en tributación,1,9
+12,11,carrera de creación literaria,25,1
+12,11,maestría en creación literaria,8,2
+12,11,carrera de estudios musicales,1,3

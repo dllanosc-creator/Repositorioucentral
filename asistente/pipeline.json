@@ -1,0 +1,52 @@
+{
+  "_comentario": "Fases según el capítulo 6.2 de la tesis, con los scripts reales de src/. El orden dentro de cada fase es el de ejecución. Edita este archivo si cambias nombres o el orden.",
+  "plan_actualizacion": [1, 2, 3, 4, 5, 6],
+  "fases": [
+    {
+      "id": 1,
+      "nombre": "Recolección e integración de datos (Excel de Alma a MongoDB)",
+      "scripts": ["00_importar_excel_mongo.py"]
+    },
+    {
+      "id": 2,
+      "nombre": "Recuperación y auditoría (extracción descriptiva del repositorio)",
+      "scripts": ["01_extraer_informacion_descriptiva.py", "02_auditar_base_mongo.py"],
+      "larga": true
+    },
+    {
+      "id": 3,
+      "nombre": "Construcción de la unidad analítica (corrige subjects y arma el texto)",
+      "scripts": ["05c_corregir_subjects_language.py", "03_construir_texto_analisis.py"]
+    },
+    {
+      "id": 4,
+      "nombre": "Normalización lingüística y diagnóstico del corpus",
+      "scripts": [
+        "04b_limpiar_texto_mongo_refinado.py",
+        "05_analisis_exploratorio_corpus.py",
+        "05b_diagnostico_terminos.py"
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Representación vectorial, modelado temático y embeddings",
+      "scripts": [
+        "06_vectorizar_y_calcular_similitud.py",
+        "09_modelado_tematico_clustering_resumenes.py",
+        "10_embeddings_transformers_resumenes.py"
+      ],
+      "larga": true
+    },
+    {
+      "id": 6,
+      "nombre": "Datos del prototipo web (webapp_documentos_final.csv)",
+      "scripts": ["11_preparar_datos_webapp.py"]
+    },
+    {
+      "id": 7,
+      "nombre": "Evaluación y validación de modelos",
+      "scripts": ["07_evaluar_recuperacion.py", "08_comparar_vectorizaciones_resumenes.py"],
+      "larga": true
+    }
+  ]
+}
