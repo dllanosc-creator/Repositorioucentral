@@ -102,13 +102,29 @@ st.markdown(
     """
     <style>
 
-    /* Ocultar cabecera superior de Streamlit */
+    /* Cabecera de Streamlit: se deja transparente y solo se oculta su barra
+       de herramientas. No se oculta la cabecera completa porque ahí vive el
+       botón que vuelve a abrir el menú lateral una vez colapsado. */
     header[data-testid="stHeader"] {
-        display: none;
+        background: transparent;
+    }
+
+    [data-testid="stToolbar"],
+    [data-testid="stDecoration"],
+    [data-testid="stStatusWidget"] {
+        visibility: hidden;
+    }
+
+    /* Botón para reabrir el menú lateral (el nombre cambia según la
+       versión de Streamlit): siempre visible. */
+    [data-testid="stExpandSidebarButton"],
+    [data-testid="stSidebarCollapsedControl"],
+    [data-testid="collapsedControl"] {
+        visibility: visible !important;
     }
 
     .block-container {
-        padding-top: 1rem;
+        padding-top: 3rem;
         padding-bottom: 3rem;
         max-width: 1500px;
     }
